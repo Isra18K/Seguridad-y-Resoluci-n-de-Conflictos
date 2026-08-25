@@ -1,0 +1,4 @@
+﻿Sistema de Gestion
+
+Version: 1.0
+Configuracion de Base de Datos:
